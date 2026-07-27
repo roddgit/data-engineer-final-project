@@ -1,0 +1,6 @@
+shipment_id,order_id,courier,shipped_date,delivered_date,status
+SHP000001,ORD000001,J&T,2026-07-28,,in_transit
+SHP000002,ORD000003,JNE,2026-07-27,,in_transit
+SHP000003,ORD000004,SiCepat,2026-07-28,,in_transit
+SHP000004,ORD000005,J&T,2026-07-28,,in_transit
+SHP000005,ORD000007,AnterAja,2026-07-28,,in_transit

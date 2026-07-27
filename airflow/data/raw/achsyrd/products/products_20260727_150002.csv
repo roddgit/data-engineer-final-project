@@ -1,0 +1,30 @@
+product_id,product_name,category_id,unit_price
+P0001,Perlengkapan Bayi - Quasi P0001,CAT001,178924
+P0002,Perlengkapan Bayi - Eligendi P0002,,1468240
+P0003,Perlengkapan Bayi - Harum P0003,,890982
+P0004,Perlengkapan Bayi - Temporibus P0004,CAT001,304375
+P0005,Perlengkapan Bayi - Odio P0005,CAT001,1588610
+P0006,Perlengkapan Bayi - Voluptates P0006,CAT001,1098857
+P0007,Alat Tulis - A P0007,CAT002,676377
+P0008,Alat Tulis - Reprehenderit P0008,CAT002,1362338
+P0009,Alat Tulis - Quasi P0009,CAT002,129200
+P0010,Elektronik - Voluptatibus P0010,CAT003,371209
+P0011,Elektronik - Accusamus P0011,CAT003,881792
+P0012,Elektronik - Excepturi P0012,CAT003,1303661
+P0013,Elektronik - Aliquid P0013,CAT003,1098418
+P0014,Kecantikan - Facilis P0014,CAT004,1759462
+P0015,Kecantikan - Nesciunt P0015,CAT004,496486
+P0016,Kecantikan - Nesciunt P0016,,913519
+P0017,Kecantikan - Quae P0017,CAT004,125742
+P0018,Kecantikan - Magni P0018,CAT004,40368
+P0019,Kecantikan - Tempora P0019,CAT004,1871349
+P0020,Fashion - Non P0020,CAT005,1023878
+P0021,Fashion - Occaecati P0021,CAT005,980613
+P0022,Fashion - Ipsa P0022,CAT005,125447
+P0023,Fashion - Alias P0023,CAT005,189285
+P0024,Makanan & Minuman - Saepe P0024,,280015
+P0025,Makanan & Minuman - Nesciunt P0025,CAT006,675495
+P0026,Makanan & Minuman - Consequuntur P0026,CAT006,1043750
+P0027,Otomotif - Odit P0027,CAT007,1525175
+P0028,Otomotif - Cum P0028,CAT007,1245519
+P0029,Otomotif - Ipsa P0029,CAT007,586174

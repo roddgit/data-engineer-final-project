@@ -1,0 +1,9 @@
+order_id,customer_id,store_id,order_date,payment_method,status
+ORD000001,C00030,ST005,2026-07-27 14:42:34,cod,pending
+ORD000002,C00023,ST005,2026-07-27 14:47:19,cod,cancelled
+ORD000003,C00031,ST001,2026-07-27 14:36:55,credit_card,pending
+ORD000004,C00007,ST003,27/07/2026 14:37:48,credit_card,pending
+ORD000005,C00031,ST001,27/07/2026 14:15:35,qris,completed
+ORD000006,C00010,ST005,27/07/2026 14:30:38,credit_card,cancelled
+ORD000007,C00026,ST004,2026-07-27 14:10:11,credit_card,pending
+ORD000005,C00031,ST001,27/07/2026 14:15:35,qris,completed

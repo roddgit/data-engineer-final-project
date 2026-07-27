@@ -1,0 +1,10 @@
+payment_id,order_id,method,amount,status,paid_at
+PAY000001,ORD000001,cod,4777367.0,pending,
+PAY000002,ORD000002,cod,8232591.0,pending,
+PAY000003,ORD000003,credit_card,3962152.0,success,2026-07-27 15:00:02
+PAY000004,ORD000004,credit_card,4454910.0,failed,
+PAY000005,ORD000005,qris,6641265.0,pending,
+PAY000006,ORD000006,credit_card,7341200.0,pending,
+PAY000007,ORD000007,credit_card,4473831,pending,
+PAY000003,ORD000003,credit_card,3962152.0,success,2026-07-27 15:00:02
+PAY000004,ORD000004,credit_card,4454910.0,failed,

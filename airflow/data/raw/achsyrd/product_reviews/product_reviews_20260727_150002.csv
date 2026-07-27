@@ -1,0 +1,3 @@
+review_id,customer_id,product_id,rating,review_text,review_date
+REV000001,C00017,P0005,1,Magni quibusdam maiores aspernatur corrupti quo veritatis autem magni.,2026-07-27
+REV000002,C00024,P0016,4,Mollitia sed laudantium voluptatibus quae adipisci non repudiandae delectus asperiores architecto.,2026-07-27
